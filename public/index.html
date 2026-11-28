@@ -1589,6 +1589,48 @@
   .jeans-card.edu-card{background:linear-gradient(120deg,#c7d2fe 0%,#a5b4fc 45%,#818cf8 100%);color:#1e1b4b;box-shadow:0 10px 26px rgba(99,102,241,.3)}
   .jeans-card.edu-card:hover{box-shadow:0 14px 34px rgba(99,102,241,.42)}
   .bl-row.mine{background:rgba(96,165,250,.1);box-shadow:inset 3px 0 0 #60a5fa}.bl-foryou{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;padding:1px 7px;border-radius:99px;background:#60a5fa;color:#0b1b3a;margin-right:4px;vertical-align:1px}
+  .jeans-card.wl-card{background:linear-gradient(120deg,#bbf7d0 0%,#4ade80 50%,#10b981 100%);color:#052e16;box-shadow:0 10px 26px rgba(16,185,129,.3)}
+  #view-wellness .edu-kpis{margin-bottom:16px} #view-wellness .wl-kpis{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .wl-focus{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:12px 16px;border-radius:16px;margin:14px 0;background:linear-gradient(120deg,rgba(74,222,128,.18),rgba(59,130,246,.16));box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);font-size:14px}
+  .wl-focus i{color:var(--muted)}
+  .wl-nudge{margin:-4px 0 14px;padding:10px 14px;border-radius:14px;background:rgba(255,213,74,.12);box-shadow:inset 3px 0 0 #ffd54a;font-size:13.5px}
+  .wl-grid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start;margin-bottom:20px}
+  .wl-side{display:flex;flex-direction:column;gap:20px}
+  .wl-mo{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#86efac;margin:14px 2px 8px}.wl-mo:first-of-type{margin-top:4px}
+  .wl-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .wl-s{display:flex;gap:12px;align-items:flex-start;padding:12px 12px 12px 14px;border-radius:16px;background:rgba(255,255,255,.04);box-shadow:inset 3px 0 0 var(--c)}
+  .wl-s.warn{background:rgba(255,213,74,.07)}.wl-s.past{opacity:.92}
+  .wl-s .date-chip{flex-shrink:0;color:#0b1020}
+  .wl-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+  .wl-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.wl-title{font-size:15px}
+  .wl-prog{font-size:11.5px;font-weight:800;padding:2px 9px;border-radius:99px}
+  .wl-when{margin-left:auto;font-size:11.5px;font-weight:800;color:var(--muted)}.wl-when.hot{color:#fca5a5}
+  .wl-meta{color:var(--muted);font-size:12.5px}.wl-meta a{color:#7dd3fc}.wl-notes{color:#cbd5e1;font-size:12.5px}
+  .wl-promo{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .wl-pr{font:inherit;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;border:1px dashed rgba(255,255,255,.25);background:transparent;color:var(--muted);cursor:pointer}
+  .wl-pr.on{border-style:solid;border-color:#4ade80;background:rgba(74,222,128,.18);color:#fff}
+  .wl-regmini{font-size:12px;color:var(--muted);display:inline-flex;align-items:center;gap:4px;margin-left:4px}.wl-regmini input,.wl-att input{width:64px;padding:4px 6px;border-radius:8px;border:1px solid var(--line);background:rgba(0,0,0,.22);color:#fff;font:inherit;font-size:12.5px}
+  .wl-warn{font-size:12px;font-weight:800;color:#ffd54a}
+  .wl-att{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:12.5px}.wl-att label{display:inline-flex;gap:6px;align-items:center}
+  .wl-rate{font-weight:800;color:#86efac}.wl-need{font-weight:800;color:#ffd54a}
+  .wl-acts{display:flex;gap:4px;flex-shrink:0}
+  .wl-tbl{width:100%;border-collapse:collapse;font-size:13px}.wl-tbl th{text-align:left;color:var(--muted);font-weight:700;font-size:12px;padding:4px 6px}.wl-tbl td{padding:7px 6px;border-top:1px solid rgba(255,255,255,.06)}.wl-tbl small{color:var(--muted)}
+  .wl-bars{display:flex;align-items:flex-end;gap:10px;height:150px;padding-top:8px}
+  .wl-bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px}.wl-bar i{display:block;width:100%;max-width:38px;border-radius:8px 8px 3px 3px;background:linear-gradient(#4ade80,#10b981)}.wl-bar b{font-size:12px}.wl-bar small{font-size:11.5px;color:var(--muted)}
+  .wl-tips{margin:0;padding-left:18px;font-size:13px;line-height:1.55;display:flex;flex-direction:column;gap:6px}
+  .wl-pasttog{font-size:16px;font-weight:800;color:#fff}
+  .modal.wl-modal{width:min(620px,100%)}
+  .wl-form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 12px;margin-top:10px}.wl-form label{display:flex;flex-direction:column;gap:5px;font-size:12.5px;font-weight:700}.wl-form .wide{grid-column:1/-1}
+  .wl-form label:first-child{grid-column:span 2}.wl-form label:nth-child(2){grid-column:span 2}
+  .wl-chk{flex-direction:row!important;align-items:center;gap:8px!important;font-size:13px}
+  .wl-review{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;max-height:36vh;overflow:auto}
+  .wl-review li{display:grid;grid-template-columns:auto 150px 124px 124px minmax(0,1fr) 150px;gap:6px;align-items:center}.wl-review li.wl-dup{opacity:.55}.wl-review li small{grid-column:2/-1;color:var(--muted);font-size:11.5px}
+  .wl-review input:not([type=checkbox]){padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:rgba(0,0,0,.22);color:#fff;font:inherit;font-size:13px;min-width:0;color-scheme:dark}
+  .wl-progs{list-style:none;margin:12px 0;padding:0;display:flex;flex-direction:column;gap:8px}.wl-progs li{display:flex;gap:8px;align-items:center}.wl-progs input{padding:7px 9px;border-radius:9px;border:1px solid var(--line);background:rgba(0,0,0,.22);color:#fff;font:inherit}.wl-progs .ic{width:52px;text-align:center}.wl-progs input[type=color]{width:44px;padding:2px;height:36px}
+  .imp-cal.on{outline:2px solid #fff;outline-offset:1px}
+  .wl-imp,.wl-imp *{font-family:inherit}
+  @media (max-width:700px){ #view-wellness .jd-head{flex-direction:column;align-items:stretch;gap:12px} #view-wellness .vid-headbtns{flex-direction:row;flex-wrap:wrap;gap:8px;align-items:center} #view-wellness .vid-headbtns>div{display:flex;gap:8px;flex-wrap:wrap} }
+  @media (max-width:900px){ .wl-grid{grid-template-columns:1fr} #view-wellness .wl-kpis{grid-template-columns:repeat(2,minmax(0,1fr))} .wl-review li{grid-template-columns:auto 1fr 1fr} .wl-review li .t,.wl-review li .l{grid-column:1/-1} .wl-form{grid-template-columns:1fr 1fr} }
   .jeans-card.vid-card{background:linear-gradient(120deg,#fecaca 0%,#f87171 50%,#ef4444 100%);color:#450a0a;box-shadow:0 10px 26px rgba(239,68,68,.3)}
   .jeans-card.vid-card:hover{box-shadow:0 14px 34px rgba(239,68,68,.42)}
   .mini-blank{border:2px dashed rgba(255,255,255,.12);border-radius:22px}
@@ -2055,7 +2097,11 @@
         <span class="jc-txt"><b>Video Analytics</b><small id="vidCardTxt"></small></span>
         <span class="jc-total" id="vidCardCount"></span>
       </button>
-      <div class="mini-blank" aria-hidden="true"></div>
+      <button class="jeans-card wl-card" data-go="wellness">
+        <span class="jc-ic">💚</span>
+        <span class="jc-txt"><b>Health &amp; Wellness</b><small id="wlCardTxt"></small></span>
+        <span class="jc-total" id="wlCardCount"></span>
+      </button>
     </div>
 
     <div class="grid g2">
@@ -2366,6 +2412,17 @@
     </div>
     <div class="vid-tabs" id="vidTabs"></div>
     <div id="vidBody"></div>
+  </section>
+  <section class="view" id="view-wellness">
+    <div class="jd-head">
+      <div>
+        <h2 class="mm-title"><span class="ttl-emo">💚</span> Health &amp; Wellness</h2>
+        <p class="upd-help">EFP and Charles Schwab sessions in one place — import the dates, plan the promotion, and track who signs up and shows up.</p>
+      </div>
+      <div class="vid-headbtns"><button class="btn" data-go="dashboard">← Dashboard</button><div><button class="btn" id="wlImportBtn">📥 Import dates</button> <button class="btn primary" id="wlAddBtn">＋ Add session</button></div></div>
+    </div>
+    <div class="vid-tabs" id="wlTabs"></div>
+    <div id="wlBody"></div>
   </section>
 
   <section class="view" id="view-mminfo">
@@ -2687,6 +2744,7 @@ function useLocal(){
   items = LS.get('items'); events = LS.get('events'); activity = LS.get(ACT_LS);
   try{ jeansDocs = JSON.parse(localStorage.getItem('hrcomms_jeans')) || {}; }catch(e){ jeansDocs = {}; }
   try{ jeansSched = JSON.parse(localStorage.getItem('hrcomms_jeansSched')) || {}; }catch(e){ jeansSched = {}; }
+  wellness = LS.get('wellness'); wellcfg = LS.get('wellcfg');
   videos = LS.get('videos'); vidcats = LS.get('vidcats'); vidcfg = LS.get('vidcfg'); edupages = LS.get('edupages'); eduinfo = LS.get('eduinfo');
   mtm = LS.get('mtm'); tmow = LS.get('tmow'); todos = LS.get('todos'); mycal = LS.get('mycal'); wio = LS.get('wio'); mminfo = LS.get('mminfo'); try{ convSched = JSON.parse(localStorage.getItem('hrcomms_convSched')||'null'); }catch(e){} social = LS.get('social'); planner = LS.get('planner'); comms = LS.get('comms'); partners = LS.get('partners');
   setTimeout(()=>{ try{ renderBell(); }catch(e){} }, 0);
@@ -2821,7 +2879,7 @@ function hubNetlifyDb(){
 }
 
 /* ---- Backup: export everything (works on claude.ai) / import a backup (Netlify copy) — Jesse only ---- */
-const BACKUP_COLS = ['items','events','activity','jeans','jeansSched','tmow','todos','planner','partners','comms','commsFiles','social','mtm','trends','emailFiles','mycal','wio','mminfo','conv','videos','vidcats','vidcfg','edupages','eduinfo'];
+const BACKUP_COLS = ['items','events','activity','jeans','jeansSched','tmow','todos','planner','partners','comms','commsFiles','social','mtm','trends','emailFiles','mycal','wio','mminfo','conv','videos','vidcats','vidcfg','edupages','eduinfo','wellness','wellcfg'];
 async function exportBackup(){
   if(!dbRef){ toast('Nothing shared to export from here.'); return; }
   toast('Gathering everything…');
@@ -2908,6 +2966,8 @@ async function initStore(){
   db.collection('social').onSnapshot(snap=>{
     social = snap.docs.map(d=>({id:d.id, ...d.data()})); renderSocial(); try{ renderVideo(); renderVideoCard(); }catch(e){}
   }, ()=>{});
+  db.collection('wellness').onSnapshot(snap=>{ wellness = snap.docs.map(d=>({id:d.id, ...d.data()})); try{ renderWellness(); renderWellnessCard(); }catch(e){} }, ()=>{});
+  db.collection('wellcfg').onSnapshot(snap=>{ wellcfg = snap.docs.map(d=>({id:d.id, ...d.data()})); try{ renderWellness(); renderWellnessCard(); }catch(e){} }, ()=>{});
   db.collection('videos').onSnapshot(snap=>{
     videos = snap.docs.map(d=>({id:d.id, ...d.data()})); renderVideo(); renderVideoCard();
   }, ()=>{});
@@ -3031,7 +3091,7 @@ async function removeEvent(id){
 }
 
 /* ================= ROUTING ================= */
-const VIEWS = ['dashboard','updates','calendar','import','jeans','tmow','planner','social','mtm','mminfo','edu','video'];
+const VIEWS = ['dashboard','updates','calendar','import','jeans','tmow','planner','social','mtm','mminfo','edu','video','wellness'];
 function route(){
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'dashboard';
   document.querySelectorAll('.view').forEach(s=>s.classList.toggle('show', s.id==='view-'+v));
@@ -3041,6 +3101,7 @@ function route(){
   lastView = v;
   if(v==='edu' && typeof renderEdu==='function'){ try{ renderEdu(); }catch(e){} }
   if(v==='video' && typeof renderVideo==='function'){ try{ renderVideo(); }catch(e){} }
+  if(v==='wellness' && typeof renderWellness==='function'){ try{ wireWellness(); renderWellness(); }catch(e){} }
   if(v==='dashboard' && typeof fitConfNote==='function') setTimeout(fitConfNote, 0);
   if(v==='tmow' && typeof renderTmow==='function'){ try{ renderTmow(); }catch(e){} }   // always open with the right buttons for whoever is viewing
   window.scrollTo({top:0});
@@ -4380,6 +4441,12 @@ function buildBriefing(){
         <ul class="bx-mmlist">${lines.map(l=>`<li>${l}</li>`).join('')}</ul></div>${go(()=>{ mmDay = k; location.hash = 'mminfo'; if(typeof renderMm==='function') setTimeout(renderMm, 60); }, 'Open')}</div>`);
     });
   }catch(e){}
+  // 💚 wellness sessions today/tomorrow, and any in the next week whose promotion isn't finished
+  try{ const soon = wellness.filter(s=>s.date >= tKey && s.date <= ymd(new Date(today.getTime()+864e5))).sort(wlSort);
+    if(soon.length) card('calm', '💚', `${soon.length > 1 ? soon.length + ' wellness sessions' : esc(wlProgOf(soon[0].prog).name) + ' session'} ${soon[0].date===tKey ? 'today' : 'tomorrow'}: ${esc(soon[0].title)}`, esc([soon[0].time ? entTime(soon[0].time) : '', soon[0].location].filter(Boolean).join(' · ')), go(()=>{ location.hash='wellness'; }, 'View'));
+    const unp = wellness.filter(s=>s.date >= tKey && s.date <= wKey && wlPromoDone(s) < WL_PROMO.length);
+    if(unp.length) card('warn', '📣', `${unp.length} wellness session${unp.length>1?'s':''} this week still need${unp.length>1?'':'s'} promoting`, esc(unp.slice(0,2).map(s=>wlProgOf(s.prog).name + ' · ' + shortDate(s.date)).join(' · ')), go(()=>{ location.hash='wellness'; }, 'Plan'));
+  }catch(e){}
   // 🏆 Team Member of the Week nominations waiting in the queue (Geena)
   if(who === 'Geena'){ const q = tmow.filter(x=>x.status==='queue'), wkAgo = Date.now() - 7*864e5, nw = q.filter(x=>(x.createdAt||0) >= wkAgo).length;
     if(q.length) card('fun', '🏆', `${q.length} TMOTW nomination${q.length>1?'s':''} waiting in the queue${nw ? ` · ${nw} new this week` : ''}`, esc(q.slice(0,3).map(x=>x.name).join(', ')) + (q.length>3 ? '…' : ''), go(()=>{ location.hash='tmow'; }, 'Review')); }
@@ -5177,6 +5244,7 @@ async function undoLastInner(){
   if(last.itemsBulk){ for(const r of last.itemsBulk){ const {id, ...d} = r; if(dbRef){ try{ await dbRef.doc('items/'+id).set(d); }catch(e){} } else items.push(r); }
     if(!dbRef){ LS.set('items', items); renderAll(); } toast(`Restored ${last.itemsBulk.length} topic${last.itemsBulk.length===1?'':'s'} ↩️`); return; }
   if(last.td){ tdSave(last.td); toast('To-do restored ↩️'); return; }
+  if(last.wl){ wlSave(last.wl); toast('Session restored ↩️'); return; }
   if(last.cp){ cpSave(last.cp); cpSel = last.cp.id; toast(`Restored ${last.cp.name} ↩️`); return; }
   if(last.pl){ const {id, ...d} = last.pl; if(dbRef){ try{ await dbRef.doc('planner/'+id).set(d); }catch(e){} } else { planner.push(last.pl); LS.set('planner', planner); renderPlanner(); } plSel = id; toast(`Restored ${d.name} ↩️`); return; }
   if(last.tmBulk){ for(const r of last.tmBulk){ const {id, ...d} = r; if(dbRef){ try{ await dbRef.doc('tmow/'+id).set(d); }catch(e){} } else { const i = tmow.findIndex(x=>x.id===id); if(i>=0) tmow[i] = r; } }
@@ -9745,6 +9813,244 @@ function vidCatSave(c){
   const {id, ...d} = c; const i = vidcats.findIndex(x=>x.id===id); if(i>=0) vidcats[i] = {id, ...d}; else vidcats.push({id, ...d});
   if(dbRef) dbRef.doc('vidcats/' + id).set(d).catch(()=>toast('Couldn’t save that page.')); else LS.set('vidcats', vidcats);
 }
+/* ===================== 💚 HEALTH & WELLNESS =====================
+   Sessions for EFP, Charles Schwab (and any program you add): import dates from a document or email, plan the promotion
+   (Minute / social / email / flyer), and track registrations and attendance. Data: wellness/<id>, wellcfg/main. */
+let wellness = [], wellcfg = [], wlProg = 'all', wlShowPast = false;
+const WL_PROG_DEFAULT = [
+  {id:'efp',    name:'EFP',            icon:'💚', color:'#34d399'},
+  {id:'schwab', name:'Charles Schwab', icon:'💼', color:'#3b82f6'},
+];
+const WL_PROMO = [['social','📱','Social'],['email','✉️','Email'],['flyer','🖼️','Flyer']];
+const wlCfg = () => wellcfg.find(x=>x.id==='main') || {};
+const wlProgs = () => { const c = wlCfg(); return (c.programs && c.programs.length) ? c.programs : WL_PROG_DEFAULT; };
+const wlProgOf = id => wlProgs().find(p=>p.id===id) || {id, name: id || 'Wellness', icon:'🌿', color:'#a3e635'};
+const wlToday = () => ymd(new Date());
+const wlSort = (a,b) => (a.date + (a.time||'99')).localeCompare(b.date + (b.time||'99'));
+function wlSaveCfg(patch){
+  const cur = {...wlCfg(), ...patch}; delete cur.id;
+  const i = wellcfg.findIndex(x=>x.id==='main'); if(i >= 0) wellcfg[i] = {id:'main', ...cur}; else wellcfg.push({id:'main', ...cur});
+  if(dbRef) dbRef.doc('wellcfg/main').set(cur).catch(()=>toast('Couldn’t save.')); else LS.set('wellcfg', wellcfg);
+  renderWellness(); renderWellnessCard();
+}
+function wlSave(rec){
+  const id = rec.id || ('wl' + Date.now().toString(36) + Math.random().toString(36).slice(2,5)); const data = {...rec}; delete data.id;
+  const i = wellness.findIndex(x=>x.id===id); if(i >= 0) wellness[i] = {id, ...data}; else wellness.push({id, ...data});
+  if(dbRef) dbRef.doc('wellness/' + id).set(data).catch(()=>toast('Couldn’t save the session.')); else LS.set('wellness', wellness);
+  renderWellness(); renderWellnessCard(); return id;
+}
+function wlDelete(id){
+  const x = wellness.find(s=>s.id===id); wellness = wellness.filter(s=>s.id!==id);
+  if(dbRef) dbRef.doc('wellness/' + id).delete().catch(()=>{}); else LS.set('wellness', wellness);
+  renderWellness(); renderWellnessCard();
+  if(x){ undoStack.push({wl:{...x}}); showUndo('Session deleted'); }
+}
+const wlLabel = s => { const n = wlProgOf(s.prog).name; return s.title.toLowerCase().startsWith(n.toLowerCase()) ? s.title : `${n}: ${s.title}`; };
+const wlMinuteLine = s => `${wlLabel(s)}${s.time ? ' - ' + entTime(s.time) + (s.endTime ? ' - ' + entTime(s.endTime) : '') : ''}${s.location ? ' (' + s.location + ')' : ''}`;
+const wlPromoDone = s => WL_PROMO.filter(([k])=>s.promo && s.promo[k]).length;
+const wlDaysTo = s => Math.round((parseYmd(s.date) - parseYmd(wlToday())) / 864e5);
+
+function renderWellnessCard(){
+  const t = $('#wlCardTxt'), n = $('#wlCardCount'); if(!t) return;
+  const up = wellness.filter(s=>s.date >= wlToday()).sort(wlSort);
+  t.textContent = up.length ? `Next: ${wlProgOf(up[0].prog).name} · ${shortDate(up[0].date)}` : 'Import EFP & Schwab dates';
+  n.textContent = up.length ? `${up.length} upcoming` : '';
+}
+function renderWellness(){
+  const box = $('#wlBody'); if(!box) return;
+  const today = wlToday(), progs = wlProgs(), mo = today.slice(0,7), yr = today.slice(0,4);
+  const inProg = s => wlProg==='all' || s.prog===wlProg;
+  const all = wellness.filter(inProg).sort(wlSort), up = all.filter(s=>s.date >= today), past = all.filter(s=>s.date < today).reverse();
+  const in30 = up.filter(s=>wlDaysTo(s) <= 30), thisMo = all.filter(s=>s.date.slice(0,7)===mo);
+  const heldYr = past.filter(s=>s.date.slice(0,4)===yr), reg = heldYr.reduce((n,s)=>n+(+s.reg||0),0), att = heldYr.reduce((n,s)=>n+(+s.att||0),0);
+  const withRate = heldYr.filter(s=>+s.reg > 0 && s.att !== '' && s.att != null), rate = withRate.length ? Math.round(withRate.reduce((n,s)=>n + Math.min(1, (+s.att||0)/(+s.reg)),0) / withRate.length * 100) : null;
+  const soon = up.filter(s=>wlDaysTo(s) <= 14), ready = soon.length ? Math.round(soon.reduce((n,s)=>n+wlPromoDone(s),0) / (soon.length*WL_PROMO.length) * 100) : null;
+  const needAtt = wellness.filter(s=>s.date < today && (s.att === '' || s.att == null)).length;
+  const focus = (wlCfg().focus || {})[mo] || '';
+  $('#wlTabs').innerHTML = [`<button class="vid-tab ${wlProg==='all'?'on':''}" data-wlprog="all">🌿 All <span>${wellness.length}</span></button>`]
+    .concat(progs.map(p=>`<button class="vid-tab ${wlProg===p.id?'on':''}" data-wlprog="${esc(p.id)}" style="--c:${p.color}">${p.icon} ${esc(p.name)} <span>${wellness.filter(s=>s.prog===p.id).length}</span></button>`))
+    .concat(`<button class="vid-tab vid-kw" data-wlprogs title="Add, rename or recolor programs">⚙️ Programs</button>`).join('');
+  const card = s => { const p = wlProgOf(s.prog), d = wlDaysTo(s), isPast = s.date < today, pd = wlPromoDone(s);
+    const warn = !isPast && d <= 7 && pd < WL_PROMO.length;
+    return `<li class="wl-s ${isPast?'past':''} ${warn?'warn':''}" style="--c:${p.color}" data-wlid="${esc(s.id)}">
+      <div class="date-chip" style="background:${p.color}"><small>${parseYmd(s.date).toLocaleDateString(undefined,{month:'short'})}</small><b>${parseYmd(s.date).getDate()}</b></div>
+      <div class="wl-main">
+        <div class="wl-top"><span class="wl-prog" style="background:color-mix(in srgb,${p.color} 25%,transparent)">${p.icon} ${esc(p.name)}</span>
+          <b class="wl-title">${esc(s.title)}</b>
+          ${isPast ? '' : `<span class="wl-when ${d<=2?'hot':''}">${d===0?'Today':d===1?'Tomorrow':`in ${d} days`}</span>`}</div>
+        <small class="wl-meta">${esc(parseYmd(s.date).toLocaleDateString(undefined,{weekday:'long'}))}${s.time ? ' · ' + esc(entTime(s.time)) + (s.endTime ? '–' + esc(entTime(s.endTime)) : '') : ''}${s.location ? ' · 📍 ' + esc(s.location) : ''}${s.link ? ` · <a href="${esc(/^https?:/i.test(s.link)?s.link:'https://'+s.link)}" target="_blank" rel="noopener">Sign-up link ↗</a>` : ''}${s.cap ? ' · ' + esc(s.cap) + ' seats' : ''}</small>
+        ${isPast
+          ? `<div class="wl-att"><label>👥 Registered <input type="number" min="0" data-wlf="reg" value="${esc(s.reg ?? '')}"></label><label>✅ Attended <input type="number" min="0" data-wlf="att" value="${esc(s.att ?? '')}"></label>${+s.reg > 0 && s.att !== '' && s.att != null ? `<span class="wl-rate">${Math.round((+s.att||0)/(+s.reg)*100)}% showed up</span>` : (s.att === '' || s.att == null ? '<span class="wl-need">Add attendance</span>' : '')}</div>`
+          : `<div class="wl-promo">${WL_PROMO.map(([k,ic,l])=>`<button class="wl-pr ${s.promo && s.promo[k] ? 'on' : ''}" data-wlpromo="${k}" title="${s.promo && s.promo[k] ? 'Done — click to undo' : 'Mark ' + l + ' promotion done'}">${ic} ${l}</button>`).join('')}
+              <label class="wl-regmini">👥 <input type="number" min="0" data-wlf="reg" value="${esc(s.reg ?? '')}" placeholder="0"> registered${s.cap ? ' / ' + esc(s.cap) : ''}</label>
+              ${warn ? '<span class="wl-warn">⚠️ Promotion not finished</span>' : ''}</div>`}
+        ${s.notes ? `<small class="wl-notes">📝 ${esc(s.notes)}</small>` : ''}
+      </div>
+      <div class="wl-acts"><button class="x" data-wledit title="Edit">✎</button><button class="x" data-wldel title="Delete">×</button></div>
+    </li>`; };
+  const groupBy = list => { const g = {}; list.forEach(s=>{ (g[s.date.slice(0,7)] = g[s.date.slice(0,7)] || []).push(s); }); return Object.entries(g); };
+  const moName = k => parseYmd(k + '-01').toLocaleDateString(undefined,{month:'long', year:'numeric'});
+  // tracking: by program (this year) and the last 6 months
+  const byProg = progs.map(p=>{ const h = heldYr.filter(s=>s.prog===p.id); return {p, n:h.length, reg:h.reduce((a,s)=>a+(+s.reg||0),0), att:h.reduce((a,s)=>a+(+s.att||0),0), up:wellness.filter(s=>s.prog===p.id && s.date >= today).length}; });
+  const months = []; for(let i = 5; i >= 0; i--){ const d = new Date(); d.setDate(1); d.setMonth(d.getMonth()-i); months.push(ymd(d).slice(0,7)); }
+  const mData = months.map(m=>({m, att: wellness.filter(inProg).filter(s=>s.date.slice(0,7)===m && s.date < today).reduce((a,s)=>a+(+s.att||0),0), n: wellness.filter(inProg).filter(s=>s.date.slice(0,7)===m).length}));
+  const mMax = Math.max(1, ...mData.map(x=>x.att));
+  box.innerHTML = `
+    <div class="wl-focus"><span>🎯 <b>${esc(parseYmd(mo+'-01').toLocaleDateString(undefined,{month:'long'}))} focus:</b> ${focus ? esc(focus) : '<i>Set a theme for this month (e.g., Financial wellness, Stress less, Know your numbers)</i>'}</span><button class="linkbtn" data-wlfocus>${focus ? 'Edit' : 'Set focus'}</button></div>
+    <div class="edu-kpis wl-kpis">
+      <div class="card edu-kpi"><b>${in30.length}</b><span>Sessions in the next 30 days</span></div>
+      <div class="card edu-kpi"><b>${thisMo.length}</b><span>This month</span></div>
+      <div class="card edu-kpi"><b>${att}</b><span>Attended this year${reg ? ` · ${reg} registered` : ''}</span></div>
+      <div class="card edu-kpi"><b>${rate == null ? '—' : rate + '%'}</b><span>Average show-up rate</span></div>
+      <div class="card edu-kpi"><b>${ready == null ? '—' : ready + '%'}</b><span>Promotion done · next 14 days</span></div>
+    </div>
+    ${needAtt ? `<div class="wl-nudge">📋 ${needAtt} past session${needAtt>1?'s need':' needs'} attendance numbers — <button class="linkbtn" data-wlpast>show past sessions</button></div>` : ''}
+    <div class="grid g2 edu-grid wl-grid">
+      <div class="card"><h3>📅 Upcoming <small class="muted" style="font-weight:600;font-size:12.5px">${up.length}</small></h3>
+        ${up.length ? groupBy(up).map(([m,l])=>`<div class="wl-mo">${esc(moName(m))}</div><ul class="wl-list">${l.map(card).join('')}</ul>`).join('') : `<p class="muted sm">No upcoming sessions${wlProg!=='all' ? ' for ' + esc(wlProgOf(wlProg).name) : ''}. Use <b>📥 Import dates</b> or <b>＋ Add session</b>.</p>`}
+      </div>
+      <div class="wl-side">
+        <div class="card"><h3>📊 This year by program</h3>
+          <table class="wl-tbl"><tr><th>Program</th><th>Held</th><th>Registered</th><th>Attended</th><th>Upcoming</th></tr>
+          ${byProg.map(x=>`<tr><td><span class="vid-dot" style="background:${x.p.color}"></span> ${x.p.icon} ${esc(x.p.name)}</td><td>${x.n}</td><td>${x.reg}</td><td>${x.att}${x.reg ? ` <small>(${Math.round(x.att/x.reg*100)}%)</small>` : ''}</td><td>${x.up}</td></tr>`).join('')}</table></div>
+        <div class="card"><h3>📈 Attendance · last 6 months</h3>
+          <div class="wl-bars">${mData.map(x=>`<div class="wl-bar" title="${esc(moName(x.m))}: ${x.att} attended · ${x.n} session${x.n===1?'':'s'}"><b>${x.att || ''}</b><i style="height:${Math.max(3, x.att/mMax*100)}%"></i><small>${parseYmd(x.m+'-01').toLocaleDateString(undefined,{month:'short'})}</small></div>`).join('')}</div></div>
+        <div class="card"><h3>💡 Planning checklist</h3><ul class="wl-tips">
+          <li>Promote each session at least <b>2 weeks</b> out — the ⚠️ flag shows up 7 days before if anything's left.</li>
+          <li>Log <b>registered</b> before and <b>attended</b> after — the show-up rate builds itself.</li>
+          <li>Pick a <b>monthly focus</b> so EFP and Schwab promotions share one theme.</li></ul></div>
+      </div>
+    </div>
+    <div class="card wl-pastcard"><h3><button class="linkbtn wl-pasttog" data-wlpast>${wlShowPast ? '▾' : '▸'} Past sessions (${past.length})</button></h3>
+      ${wlShowPast ? (past.length ? groupBy(past).map(([m,l])=>`<div class="wl-mo">${esc(moName(m))}</div><ul class="wl-list">${l.map(card).join('')}</ul>`).join('') : '<p class="muted sm">No past sessions yet.</p>') : ''}</div>`;
+}
+/* add / edit one session */
+function openWlSession(id, preset){
+  const s = id ? wellness.find(x=>x.id===id) : {prog: preset || (wlProg!=='all' ? wlProg : wlProgs()[0].id), date:wlToday(), time:'', endTime:'', title:'', location:'', link:'', cap:'', notes:''};
+  if(!s) return;
+  openModal(`<h3>${id ? '✎ Edit session' : '＋ Add a wellness session'}</h3>
+    <form id="wlForm" class="wl-form">
+      <label>Program<select name="prog">${wlProgs().map(p=>`<option value="${esc(p.id)}" ${p.id===s.prog?'selected':''}>${p.icon} ${esc(p.name)}</option>`).join('')}</select></label>
+      <label class="wide">Title<input name="title" required maxlength="120" value="${esc(s.title||'')}" placeholder="e.g., 401(k) one-on-one consultations"></label>
+      <label>Date<input type="date" name="date" required value="${esc(s.date||'')}"></label>
+      <label>Start<input type="time" name="time" value="${esc(s.time||'')}"></label>
+      <label>End<input type="time" name="endTime" value="${esc(s.endTime||'')}"></label>
+      <label>Seats<input type="number" min="0" name="cap" value="${esc(s.cap||'')}" placeholder="optional"></label>
+      <label class="wide">Location<input name="location" maxlength="120" value="${esc(s.location||'')}" placeholder="Room, building or “Virtual”"></label>
+      <label class="wide">Sign-up / meeting link<input name="link" maxlength="400" value="${esc(s.link||'')}" placeholder="https://…"></label>
+      <label class="wide">Notes<textarea name="notes" rows="2" maxlength="600">${esc(s.notes||'')}</textarea></label>
+      ${id ? '' : `<label class="wide wl-chk"><input type="checkbox" name="toCal" checked> Also add it to the Main Calendar</label>`}
+      <div class="actions wide"><button type="button" class="btn" data-close>Cancel</button><button class="btn primary">${id ? 'Save' : 'Add session'}</button></div>
+    </form>`, 'wl-modal');
+  $('#wlForm').onsubmit = async e=>{ e.preventDefault(); const d = Object.fromEntries(new FormData(e.target).entries());
+    const rec = {...s, prog:d.prog, title:d.title.trim(), date:d.date, time:d.time||'', endTime:d.endTime||'', cap:d.cap||'', location:d.location.trim(), link:d.link.trim(), notes:d.notes.trim(), promo:s.promo||{}, reg:s.reg ?? '', att:s.att ?? '', createdAt:s.createdAt||Date.now(), ...(getWho() && !s.by ? {by:getWho()} : {})};
+    wlSave(rec); closeModal(); toast(id ? 'Session saved' : '💚 Session added');
+    if(!id && d.toCal) await wlToCal([rec]); };
+}
+async function wlToCal(list){
+  let n = 0;
+  for(const s of list){
+    const title = wlLabel(s);
+    if(events.some(e=>e.date===s.date && e.title===title)) continue;
+    const ev = {cal:'main', date:s.date, title, time:s.time||'', endDate:'', endTime:s.endTime||'', location:s.location||'', notes:s.link ? 'Sign up: ' + s.link : '', createdAt:Date.now(), source:'Health & Wellness', ...(getWho()?{by:getWho()}:{})};
+    try{ if(dbRef) await dbRef.collection('events').add(ev); else { events.push({id:'l'+Date.now()+Math.random().toString(36).slice(2,6), ...ev}); LS.set('events', events); } n++; }catch(e){}
+  }
+  if(n) toast(`🗓️ Added ${n} to the Main Calendar`);
+}
+/* 📥 import dates and times from a document, email or typed notes */
+function wlScan(text, prog){
+  const p = wlProgOf(prog), out = [], seen = new Set();
+  bsClauses(text).forEach(c=>{
+    if(!c) return; const raw = c.replace(/^[*•\-–]\s*/, '');
+    const w = detectRange(raw); if(!w || !w.date) return;
+    const dm = raw.match(/\b(\d{1,2}\/\d{1,2}|\d{4}-\d{2}-\d{2}|(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\s+\d|(mon|tue|wed|thu|fri|sat|sun)[a-z]*\b)/i);
+    const tr = bsTimes(raw), place = bsPlace(raw) || (w.location||''), named = bsTitle(raw, dm ? dm.index : -1);
+    let title = (named && named.split(/\s+/).length >= 2 ? named : '') || bsTypedTitle(raw, place) || named || '';
+    const pn = p.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const forM = raw.match(/\b(?:for|host(?:s|ing)?(?: an?| the)?|offer(?:s|ing)?(?: an?)?)\s+([A-Za-z0-9()'’&/\- ]{4,60}?)\s+(?:on|from|at|this|next)\b/i);
+    if(forM && (!title || new RegExp('^' + pn + '$', 'i').test(title.trim()) || title.split(/\s+/).length < 2)) title = forM[1].trim();
+    title = title.replace(new RegExp('^\\s*' + pn + '\\s*[:\\-–—]?\\s*', 'i'), '').trim();
+    if(title) title = title.charAt(0).toUpperCase() + title.slice(1);
+    if(!title || /^(session|event|meeting)$/i.test(title)) title = p.name === 'Charles Schwab' ? 'Retirement planning session' : p.name + ' session';
+    let time = tr ? tr.time : (w.time||''); const endTime = tr ? tr.endTime : (w.endTime||'');
+    if(time === '00:00' && endTime && endTime > '00:00' && endTime <= '16:00') time = '12:00';   // "12:00-1:00pm" is noon, not midnight
+    const k = w.date + '|' + time; if(seen.has(k)) return; seen.add(k);
+    const link = (raw.match(/https?:\/\/\S+/) || [''])[0].replace(/[).,]+$/, '');
+    out.push({on:true, prog, date:w.date, time, endTime:endTime||'', title:title.slice(0,120), location:place, link, dup: wellness.some(s=>s.prog===prog && s.date===w.date && (s.time||'')===(time||''))});
+  });
+  out.forEach(x=>{ if(x.dup) x.on = false; });
+  return out.sort(wlSort);
+}
+function openWlImport(){
+  let prog = wlProg!=='all' ? wlProg : '', found = [];
+  openModal(`<h3>📥 Import wellness dates</h3>
+    <div class="mmp-wrap wl-imp">
+      <div class="imp-step"><span class="num">1</span> Which program are these for?</div>
+      <div class="mma-opts">${wlProgs().map(p=>`<button type="button" class="imp-cal ${prog===p.id?'on':''}" data-wlip="${esc(p.id)}" style="--c:${p.color}">${p.icon} ${esc(p.name)}</button>`).join('')}</div>
+      <div class="imp-step" style="margin-top:8px"><span class="num">2</span> Drop the schedule, or type / paste it</div>
+      <label class="drop mma-drop" id="wlDrop"><input type="file" id="wlFile" accept=".pdf,.docx,.xlsx,.xls,.csv,.txt,.eml" hidden><div class="drop-ic">📄</div><b>Drag &amp; drop a file here</b><span>or click to browse · PDF, Word (.docx), Excel, CSV or text</span></label>
+      <textarea id="wlText" class="bm-box" style="min-height:120px" placeholder="Type it in or paste an email — e.g.&#10;Schwab one-on-ones Tuesday 12/8 9am-3pm in the HR Training Room&#10;EFP lunch & learn 12/15 12:00-1:00pm, Virtual — https://…"></textarea>
+      <div class="actions" style="margin-top:10px"><button class="btn primary" id="wlFind">🔎 Find dates</button></div>
+      <div id="wlFound"></div>
+    </div>`, 'wide bm-modal');
+  const show = () => {
+    const n = found.filter(x=>x.on).length;
+    $('#wlFound').innerHTML = !found.length ? '' : `<div class="imp-step" style="margin-top:14px"><span class="num">3</span> Check them over — ${found.length} found${found.some(x=>x.dup) ? ' · already-added ones are unticked' : ''}</div>
+      <ul class="wl-review">${found.map((x,i)=>`<li class="${x.dup?'wl-dup':''}" data-wli="${i}"><input type="checkbox" data-wlr="on" ${x.on?'checked':''}>
+        <input type="date" data-wlr="date" value="${esc(x.date)}"><input type="time" data-wlr="time" value="${esc(x.time)}"><input type="time" data-wlr="endTime" value="${esc(x.endTime)}">
+        <input data-wlr="title" value="${esc(x.title)}" class="t"><input data-wlr="location" value="${esc(x.location)}" placeholder="Location" class="l">${x.dup ? '<small>already added</small>' : ''}</li>`).join('')}</ul>
+      <label class="wl-chk" style="margin-top:8px"><input type="checkbox" id="wlToCal" checked> Also add them to the Main Calendar</label>
+      <div class="actions"><button class="btn" data-close>Cancel</button><button class="btn primary" id="wlAddAll" ${n?'':'disabled'}>Add ${n} session${n===1?'':'s'}</button></div>`;
+  };
+  const scan = text => { if(!prog){ toast('Pick EFP or Charles Schwab first.'); return; } found = wlScan(text, prog); if(!found.length) toast('No dates found — try including the month/day and time.'); show(); };
+  const dz = $('#wlDrop');
+  ['dragenter','dragover'].forEach(n=>dz.addEventListener(n, e=>{ e.preventDefault(); dz.classList.add('over'); }));
+  ['dragleave','drop'].forEach(n=>dz.addEventListener(n, e=>{ e.preventDefault(); dz.classList.remove('over'); }));
+  const readF = async f => { try{ const t = await mmReadDoc(f); $('#wlText').value = t.slice(0, 20000); scan(t); }catch(err){ toast(err.message || 'Couldn’t read that file.'); } };
+  dz.addEventListener('drop', e=>{ const f = e.dataTransfer.files[0]; if(f) readF(f); });
+  $('#wlFile').onchange = e=>{ const f = e.target.files[0]; e.target.value = ''; if(f) readF(f); };
+  $('#modal').onclick = async e=>{
+    const b = e.target.closest('[data-wlip]'); if(b){ prog = b.dataset.wlip; document.querySelectorAll('[data-wlip]').forEach(x=>x.classList.toggle('on', x===b)); found.forEach(x=>{ x.prog = prog; }); if($('#wlText').value.trim()) scan($('#wlText').value); return; }
+    if(e.target.closest('#wlFind')){ const t = $('#wlText').value.trim(); if(!t){ toast('Paste or type the dates first.'); return; } scan(t); return; }
+    if(e.target.closest('#wlAddAll')){ const pick = found.filter(x=>x.on && /^\d{4}-\d{2}-\d{2}$/.test(x.date)); const recs = [];
+      pick.forEach((x,k)=>{ const rec = {prog:x.prog, title:x.title.trim() || wlProgOf(x.prog).name + ' session', date:x.date, time:x.time||'', endTime:x.endTime||'', location:(x.location||'').trim(), link:x.link||'', cap:'', notes:'', promo:{}, reg:'', att:'', createdAt:Date.now()+k, ...(getWho()?{by:getWho()}:{})}; wlSave(rec); recs.push(rec); });
+      const toCal = $('#wlToCal') && $('#wlToCal').checked; closeModal(); toast(`💚 Added ${pick.length} session${pick.length===1?'':'s'}`); if(toCal) await wlToCal(recs); return; }
+  };
+  $('#modal').onchange = e=>{ const li = e.target.closest('[data-wli]'); if(!li) return; const x = found[+li.dataset.wli], f = e.target.dataset.wlr; x[f] = e.target.type==='checkbox' ? e.target.checked : e.target.value; if(f==='on'){ const n = found.filter(y=>y.on).length, btn = $('#wlAddAll'); btn.disabled = !n; btn.textContent = `Add ${n} session${n===1?'':'s'}`; } };
+}
+function openWlPrograms(){
+  const list = wlProgs().map(p=>({...p}));
+  const draw = () => `<h3>⚙️ Wellness programs</h3><p class="sub">Rename, recolor or add programs (e.g., EAP, Biometric screenings, Fitness challenge).</p>
+    <ul class="wl-progs">${list.map((p,i)=>`<li data-wpi="${i}"><input data-wp="icon" value="${esc(p.icon)}" maxlength="4" class="ic"><input data-wp="name" value="${esc(p.name)}" maxlength="40"><input type="color" data-wp="color" value="${esc(p.color)}">${list.length > 1 ? `<button class="x" data-wpdel="${i}" title="Remove">×</button>` : ''}</li>`).join('')}</ul>
+    <button class="linkbtn" data-wpadd>＋ Add a program</button>
+    <div class="actions"><button class="btn" data-close>Cancel</button><button class="btn primary" data-wpsave>Save</button></div>`;
+  openModal(draw(), 'wl-modal');
+  $('#modal').oninput = e=>{ const li = e.target.closest('[data-wpi]'); if(li) list[+li.dataset.wpi][e.target.dataset.wp] = e.target.value; };
+  $('#modal').onclick = e=>{
+    if(e.target.closest('[data-wpadd]')){ list.push({id:'p' + Date.now().toString(36), name:'New program', icon:'🌿', color:'#a3e635'}); $('#modal').innerHTML = draw(); return; }
+    const d = e.target.closest('[data-wpdel]'); if(d){ const p = list[+d.dataset.wpdel]; if(wellness.some(s=>s.prog===p.id) && !confirm(`${p.name} has sessions. Remove the program anyway? (The sessions stay.)`)) return; list.splice(+d.dataset.wpdel, 1); $('#modal').innerHTML = draw(); return; }
+    if(e.target.closest('[data-wpsave]')){ wlSaveCfg({programs:list.map(p=>({...p, name:p.name.trim() || 'Program'}))}); closeModal(); toast('Programs saved'); }
+  };
+}
+function wireWellness(){
+  const v = $('#view-wellness'); if(!v || v._wired) return; v._wired = true;
+  $('#wlAddBtn').onclick = ()=>openWlSession(null);
+  $('#wlImportBtn').onclick = openWlImport;
+  v.addEventListener('click', e=>{
+    const t = e.target.closest('[data-wlprog]'); if(t){ wlProg = t.dataset.wlprog; renderWellness(); return; }
+    if(e.target.closest('[data-wlprogs]')){ openWlPrograms(); return; }
+    if(e.target.closest('[data-wlpast]')){ wlShowPast = !wlShowPast || e.target.closest('.wl-nudge') ? true : false; renderWellness(); if(wlShowPast) setTimeout(()=>{ const c = $('.wl-pastcard'); if(c) c.scrollIntoView({behavior:'smooth', block:'start'}); }, 50); return; }
+    if(e.target.closest('[data-wlfocus]')){ const mo = wlToday().slice(0,7), cur = (wlCfg().focus||{})[mo] || '';
+      const val = prompt(`Theme for ${parseYmd(mo+'-01').toLocaleDateString(undefined,{month:'long'})}:`, cur); if(val == null) return;
+      wlSaveCfg({focus:{...(wlCfg().focus||{}), [mo]: val.trim()}}); return; }
+    const li = e.target.closest('[data-wlid]'); if(!li) return; const s = wellness.find(x=>x.id===li.dataset.wlid); if(!s) return;
+    const pr = e.target.closest('[data-wlpromo]'); if(pr){ wlSave({...s, promo:{...(s.promo||{}), [pr.dataset.wlpromo]: !(s.promo||{})[pr.dataset.wlpromo]}}); return; }
+    if(e.target.closest('[data-wledit]')){ openWlSession(s.id); return; }
+    if(e.target.closest('[data-wldel]')){ wlDelete(s.id); return; }
+  });
+  v.addEventListener('change', e=>{ const li = e.target.closest('[data-wlid]'), f = e.target.dataset.wlf; if(!li || !f) return; const s = wellness.find(x=>x.id===li.dataset.wlid); if(s) wlSave({...s, [f]: e.target.value === '' ? '' : Math.max(0, +e.target.value)}); });
+}
+
 function renderVideoCard(){
   const t = $('#vidCardTxt'), n = $('#vidCardCount'); if(!t) return;
   const all = vidAll(), views = all.reduce((s,v)=>s+(+v.views||0),0);
@@ -10423,7 +10729,7 @@ $('#modalBg').addEventListener('click', e=>{ if(e.target.id==='modalBg' || e.tar
 document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
 
 /* ================= BOOT ================= */
-function renderAll(){ try{ renderMm(); renderEduCard(); renderVideoCard(); if(location.hash==='#video') renderVideo(); }catch(e){} renderFiles(); renderMtm(); renderSocial(); renderTodos(); renderDashboard(); renderUpdates(); renderCalendar(); renderJeans(); renderTmow(); renderPlanner(); }
+function renderAll(){ try{ renderMm(); renderEduCard(); renderVideoCard(); renderWellnessCard(); if(location.hash==='#video') renderVideo(); if(location.hash==='#wellness') renderWellness(); }catch(e){} renderFiles(); renderMtm(); renderSocial(); renderTodos(); renderDashboard(); renderUpdates(); renderCalendar(); renderJeans(); renderTmow(); renderPlanner(); }
 /* ================= WHO'S VIEWING (remembered on this computer) ================= */
 const PEOPLE = [
   {name:'Erin',  grad:'linear-gradient(135deg,#ff6b6b,#ff9f1c)', color:'#ff6b6b'},
